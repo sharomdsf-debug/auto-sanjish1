@@ -2,10 +2,10 @@
   "bank_name": "ICB",
   "bank_id": "icb",
   "website": "https://icb.tj/",
-  "scraped_at": "28.11.2026 20:11:06",
+  "scraped_at": "29.11.2026 07:29:44",
   "data": {
     "title": "The URL you requested has been blocked",
-    "body_text": "block\nWeb Page Blocked!\n\nThe page cannot be displayed. Please contact the administrator for additional information.\n\nURL: icb.tj/\n\nClient IP: 52.7.11.124\nAttack ID: 20000051\nMessage ID: 000322849851",
+    "body_text": "block\nWeb Page Blocked!\n\nThe page cannot be displayed. Please contact the administrator for additional information.\n\nURL: icb.tj/\n\nClient IP: 172.200.175.242\nAttack ID: 20000051\nMessage ID: 000322936418",
     "tables": [],
     "api_responses": [],
     "exchange_related": []
