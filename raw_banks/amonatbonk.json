@@ -2,13 +2,12 @@
   "bank_name": "Амонатбонк",
   "bank_id": "amonatbonk",
   "website": "https://amonatbonk.tj/",
-  "scraped_at": "13.12.2026 13:18:31",
+  "scraped_at": "14.12.2026 03:43:41",
   "data": {
-    "title": "",
-    "body_text": "",
+    "title": "The URL you requested has been blocked",
+    "body_text": "block\nWeb Page Blocked!\n\nThe page cannot be displayed. Please contact the administrator for additional information.\n\nURL: amonatbonk.tj/\n\nClient IP: 172.170.46.146\nAttack ID: 20000051\nMessage ID: 000008984959",
     "tables": [],
     "api_responses": [],
     "exchange_related": []
-  },
-  "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://amonatbonk.tj/\nCall log:\n  - navigating to \"https://amonatbonk.tj/\", waiting until \"networkidle\"\n"
+  }
 }
