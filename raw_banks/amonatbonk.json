@@ -2,10 +2,10 @@
   "bank_name": "Амонатбонк",
   "bank_id": "amonatbonk",
   "website": "https://amonatbonk.tj/",
-  "scraped_at": "15.12.2026 09:59:47",
+  "scraped_at": "15.12.2026 19:30:01",
   "data": {
     "title": "The URL you requested has been blocked",
-    "body_text": "block\nWeb Page Blocked!\n\nThe page cannot be displayed. Please contact the administrator for additional information.\n\nURL: amonatbonk.tj/\n\nClient IP: 20.55.229.240\nAttack ID: 20000051\nMessage ID: 000017381008",
+    "body_text": "block\nWeb Page Blocked!\n\nThe page cannot be displayed. Please contact the administrator for additional information.\n\nURL: amonatbonk.tj/\n\nClient IP: 172.185.167.39\nAttack ID: 20000051\nMessage ID: 000019631482",
     "tables": [],
     "api_responses": [],
     "exchange_related": []
