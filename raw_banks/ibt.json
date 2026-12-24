@@ -2,7 +2,7 @@
   "bank_name": "IBT",
   "bank_id": "ibt",
   "website": "https://ibt.tj/",
-  "scraped_at": "24.12.2026 06:13:01",
+  "scraped_at": "24.12.2026 19:01:23",
   "data": {
     "title": "",
     "body_text": "",
@@ -10,5 +10,5 @@
     "api_responses": [],
     "exchange_related": []
   },
-  "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://ibt.tj/\nCall log:\n  - navigating to \"https://ibt.tj/\", waiting until \"networkidle\"\n"
+  "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://ibt.tj/\nCall log:\n  - navigating to \"https://ibt.tj/\", waiting until \"networkidle\"\n"
 }
