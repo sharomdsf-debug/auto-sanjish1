@@ -2,13 +2,12 @@
   "bank_name": "Коммерсбонк",
   "bank_id": "commerce",
   "website": "https://cbt.tj/",
-  "scraped_at": "25.12.2026 18:46:49",
+  "scraped_at": "26.12.2026 05:52:09",
   "data": {
-    "title": "",
-    "body_text": "",
+    "title": "503 Service Unavailable",
+    "body_text": "Service Unavailable\n\nThe server is temporarily unable to service your request due to maintenance downtime or capacity problems. Please try again later.",
     "tables": [],
     "api_responses": [],
     "exchange_related": []
-  },
-  "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cbt.tj/\nCall log:\n  - navigating to \"https://cbt.tj/\", waiting until \"networkidle\"\n"
+  }
 }
