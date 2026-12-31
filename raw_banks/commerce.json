@@ -2,7 +2,7 @@
   "bank_name": "Коммерсбонк",
   "bank_id": "commerce",
   "website": "https://cbt.tj/",
-  "scraped_at": "30.12.2026 19:32:39",
+  "scraped_at": "31.12.2026 06:16:02",
   "data": {
     "title": "",
     "body_text": "",
@@ -10,5 +10,5 @@
     "api_responses": [],
     "exchange_related": []
   },
-  "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cbt.tj/\nCall log:\n  - navigating to \"https://cbt.tj/\", waiting until \"networkidle\"\n"
+  "error": "Page.goto: Timeout 180000ms exceeded.\nCall log:\n  - navigating to \"https://cbt.tj/\", waiting until \"networkidle\"\n"
 }
