@@ -2,13 +2,12 @@
   "bank_name": "ICB",
   "bank_id": "icb",
   "website": "https://icb.tj/",
-  "scraped_at": "31.12.2026 06:27:00",
+  "scraped_at": "31.12.2026 20:03:47",
   "data": {
-    "title": "",
-    "body_text": "",
+    "title": "The URL you requested has been blocked",
+    "body_text": "block\nWeb Page Blocked!\n\nThe page cannot be displayed. Please contact the administrator for additional information.\n\nURL: icb.tj/\n\nClient IP: 20.161.69.43\nAttack ID: 20000051\nMessage ID: 000339277434",
     "tables": [],
     "api_responses": [],
     "exchange_related": []
-  },
-  "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://icb.tj/\nCall log:\n  - navigating to \"https://icb.tj/\", waiting until \"networkidle\"\n"
+  }
 }
